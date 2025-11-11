@@ -1,0 +1,29 @@
+# Ignore everything.
+*
+
+# Do not ignore source files.
+!*.c
+!*.cxx
+!*.cc
+!*.cpp
+!*.hpp
+!*.h
+!lib/
+!test/
+
+# Do not ignore clang-format file.
+!.clang-format
+
+# Do not ignore ignoring list.
+!.gitignore
+
+# Do not ignore attribuites.
+!.gitattributes
+
+# Do not ignore README.
+!README.md
+
+# Do not ignore classroom workflow for tests.
+!.github/
+!.github/workflows/
+!.github/workflows/classroom.yml
